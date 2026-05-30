@@ -281,6 +281,8 @@ The system uses prefixed category codes for automatic grouping in analytics:
 ## Screenshots
 
 > Dashboard with Inventory Health Banner, KPI Cards, and Analytics Charts
+<img width="1600" height="722" alt="zap dashboard" src="https://github.com/user-attachments/assets/b3f4c131-c53f-4467-b371-eb1e624f8045" />
+
 
 The system features a modern enterprise UI inspired by SAP, Oracle NetSuite, and Odoo — designed to be portfolio-ready for Data Analyst, Business Analyst, ERP Analyst, and Information Systems roles.
 
